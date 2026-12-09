@@ -146,14 +146,6 @@ Os arquivos são criados nas respectivas operações de gravação caso ainda n�
 - Eventos lotados não aceitam incremento de participantes.
 - Entradas numéricas inválidas solicitam uma nova tentativa.
 
-## Possíveis melhorias
-
-- Vincular participantes aos eventos e consultar a lista de inscritos.
-- Verificar e-mails duplicados antes de salvar um cadastro. A classe `Pessoa` já implementa comparação por e-mail com `equals()` e `hashCode()`, mas o fluxo atual de cadastro ainda não utiliza essa comparação para impedir duplicidades.
-- Validar o formato dos e-mails.
-- Permitir cancelamento de inscrições e edição dos dados dos participantes.
-- Evoluir a persistência para um banco de dados.
-- Adicionar testes automatizados e uma interface gráfica ou web.
 
 ---
 
